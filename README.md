@@ -64,5 +64,100 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VideoTextRemover.ai MCP & Video Erase API is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://videotextremover.ai/mcp
+VideoTextRemover.ai provides an AI-powered service that removes burned‑in subtitles, captions, titles, timestamps, and watermarks from MP4 and MOV video files up to 1080p resolution. Users can process videos directly through the online tool, with a free allowance of 30 seconds per month, and integrate the service via the MCP (Multi‑Channel Platform) for automated workflows. The platform emphasizes privacy, does not store uploaded videos, and offers a public MCP endpoint for developers.
+
+**Areas:** Company · Video · AI · Subtitles · Watermark
+
+## VideoTextRemover.ai MCP & Video Erase API on APIs.io
+
+Everything profiled for VideoTextRemover.ai MCP & Video Erase API is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/videotextremover-ai/](https://apis.io/providers/videotextremover-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Video Text Remover API](https://apis.io/apis/videotextremover-ai/video-text-remover-api/) — API for removing burned‑in subtitles, captions, titles, timestamps, and watermarks from MP4/MOV videos up to 1080p via MCP.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VideoTextRemover.ai MCP & Video Erase API Domain Security](https://apis.io/security/videotextremover-ai/videotextremover-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [VideoTextRemover.ai MCP & Video Erase API Plans Pricing](https://apis.io/plans/videotextremover-ai/videotextremover-ai-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://videotextremover.ai/)
+- [Documentation](https://videotextremover.ai/.well-known/mcp.json)
+- [Pricing](https://videotextremover.ai/pricing)
+- [Terms of service](https://videotextremover.ai/terms)
+- [Privacy policy](https://videotextremover.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 18.2** — emerging · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 16.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/videotextremover-ai/](https://apis.io/providers/videotextremover-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VideoTextRemover.ai MCP & Video Erase API: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/videotextremover-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
